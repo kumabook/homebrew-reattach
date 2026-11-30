@@ -1,26 +1,26 @@
 class Reattachd < Formula
   desc "Remote control daemon for tmux sessions"
   homepage "https://github.com/kumabook/Reattach"
-  version "2.1.1"
+  version "2.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/kumabook/Reattach/releases/download/v2.1.1/reattachd-darwin-aarch64.tar.gz"
-      sha256 "286475f11c94bee07697cce9b332aa3f290e0431ab2c60b09f605e8b46d78477"
+      url "https://github.com/kumabook/Reattach/releases/download/v2.2.0/reattachd-darwin-aarch64.tar.gz"
+      sha256 "8a568fcc8e9accdb2e219cbd1b1b4bd85b84d7ca7bcc9a6bfd387a8c978e6558"
     else
-      url "https://github.com/kumabook/Reattach/releases/download/v2.1.1/reattachd-darwin-x86_64.tar.gz"
-      sha256 "1ed74e585ff9f8dda244dc90792e211b82e41b4a880898f2715016c5e4010e15"
+      url "https://github.com/kumabook/Reattach/releases/download/v2.2.0/reattachd-darwin-x86_64.tar.gz"
+      sha256 "fdca072a53a68403aa6175cac2788a76c9cea788cc0a9d67d7eb10dc9c88572b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/kumabook/Reattach/releases/download/v2.1.1/reattachd-linux-aarch64-gnu.tar.gz"
-      sha256 "df276363b6dccdd94d5ffe33e4599cb48197fe80a32ca322c933c8861b73b545"
+      url "https://github.com/kumabook/Reattach/releases/download/v2.2.0/reattachd-linux-aarch64-gnu.tar.gz"
+      sha256 "de3464ccb4a59526a83b54b98cf0a41eb549e58436cdb97349927736a157ecfd"
     else
-      url "https://github.com/kumabook/Reattach/releases/download/v2.1.1/reattachd-linux-x86_64-musl.tar.gz"
-      sha256 "81b52c8585c307f7ea7047618cbf2d1ec9ae866d711a12f17813dcac61abb4bb"
+      url "https://github.com/kumabook/Reattach/releases/download/v2.2.0/reattachd-linux-x86_64-musl.tar.gz"
+      sha256 "5e11916320a4752a2e345aa14a63cec5988b4a8f1bc5f1b18d06c481c9bff1eb"
     end
   end
 
